@@ -1,10 +1,6 @@
 # Spotify App Guideline 
 
-INK editor plugin architecture is divided into two APIs i.e. `core` and `draw`. Both APIs contains number of methods for Plugin Developer to use for performing different functionalities.
 
-Used to create form elements.
-
-**Available in** : `draw`
 
 **Credentials**
 
