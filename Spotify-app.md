@@ -9,16 +9,15 @@ Used to create form elements.
 **Credentials**
 
 ```js
-var CLIENT_ID = '94d397db951549bbae0e8996e31aafc3';
-var CLIENT_SECRET = '58037c60e9cd4e30b35cbd0eb09d49e9';
+const CLIENT_ID = '94d397db951549bbae0e8996e31aafc3';
+const CLIENT_SECRET = '58037c60e9cd4e30b35cbd0eb09d49e9';
 ```
 
 
 
-**Example** : 
-```
+**Get access token**
+```js
 
-// Get access token
 fetch('https://accounts.spotify.com/api/token', {
   method: 'POST',
   body: 'grant_type=client_credentials',
@@ -29,11 +28,14 @@ fetch('https://accounts.spotify.com/api/token', {
 }).then((response) => {
   response.json().then((data) => {
     console.log(data.access_token);
-    token = data.access_token;
   });
 });
 
-// Get tracks data
+```
+
+**Get tracks data**
+```js
+
 function getTrackData(query) {
   fetch(`https://api.spotify.com/v1/search?q=${query}&type=track`, {
     method: 'GET',
@@ -45,15 +47,17 @@ function getTrackData(query) {
   );
 }
 
-// audio Constructor
-const audio = new Audio(
-  'https://p.scdn.co/mp3-preview/10b5159f624fc9a14fefd3d37cd7e'
-);
+```
+
+
+
+**Audio Constructor**
+```js
+
+const audio = new Audio( 'preview-url' );
 
 audio.play();
 audio.pause();
-
-
 
 ```
 ---
